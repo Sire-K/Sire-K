@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Sire-K 👋
 
-<!--
-**Sire-K/Sire-K** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **Computer Engineering** student building low-latency backend systems, storage engines, and AI inference infrastructure in **Rust** and **Python**.
 
-Here are some ideas to get you started:
+- 🔭 Currently building **NeuralGate** — an AI gateway in Rust (`Axum` + custom routing DSL) that classifies prompts, enforces safety policies, and routes requests across GPU and NPU backends.
+- ⚡ Recently built **ChronoKV** — a RESP-compatible key-value store in Rust with CRC32 write-ahead logging, 4 KB page snapshots, crash recovery, and a FastAPI semantic cache.
+- 🎯 Seeking **Backend**, **Systems/Infrastructure**, or **Applied AI Engineering** internships.
+- 📫 Reach me at: **ash.yakkha@gmaill.com** | **linkedin.com/in/अभिशेक-देवान-077262310**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Engineering Work
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[ChronoKV](https://github.com/Sire-K/ChronoKV)** | `Rust` `Python` `FastAPI` `Docker` | RESP TCP server with append-only WAL crash recovery, 4 KB page framing, flamegraph CPU profiling, and sentence-embedding semantic cache (~27.3k ops/s local RESP throughput). |
+| **[NeuralGate](https://github.com/Sire-K/NeuralGate)** | `Rust` `Axum` `Tokio` `OpenVINO` `FastAPI` | OpenAI-compatible inference router featuring a custom policy lexer/parser/evaluator DSL to route workloads between GPU and NPU workers. |
+| **[Mathis "I"](https://github.com/Sire-K/Mathis-I)** | `React` `Node.js` `PostgreSQL` `OAuth 2.0` `Llama 3` | Context-filtered educational assistant retrieving curated study material before generating explanations to reduce hallucinations. |
+
+---
+
+### Core Stack
+
+- **Systems & Backend:** Rust (`Tokio`, `Axum`), Python (`FastAPI`), TCP/RESP Protocols, REST APIs
+- **AI & Data:** PyTorch, Sentence Transformers, OpenVINO, Semantic Caching, PostgreSQL (`pgvector`), MongoDB
+- **Tooling & Profiling:** Docker, Docker Compose, Git, Linux, `perf` / Flamegraphs
